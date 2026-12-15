@@ -154,3 +154,6 @@ Parts come from LCSC and are converted to KiCad symbols, footprints and 3D model
 - [KiCad](https://www.kicad.org/) for schematic and PCB design
 - [easyeda2kicad](https://github.com/uPesy/easyeda2kicad.py) for converting LCSC parts to KiCad libraries
 - Git for version control
+
+AI Disclosure:
+During this project, I used AI to help with debugging KiCad errors and to assist in writing firmware.
