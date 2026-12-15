@@ -1,0 +1,39 @@
+Item,Designators,Qty per board,Type,Description,Package,Manufacturer,MPN,LCSC Part #,Unit price (USD),Price basis,Line cost per board (USD),LCSC stock (Dec 2026),LCSC link,Notes
+1,"C1,C29,C30",3,Capacitor (MLCC),1µF ±10% 25V X5R,0402,Samsung Electro-Mechanics,CL05A105KA5NQNC,C52923,0.0027,LCSC listed price,0.0081,2905500,https://www.lcsc.com/product-detail/C52923.html,
+2,"C2,C4,C5,C6,C7,C12,C13,C14,C32",9,Capacitor (MLCC),10µF ±10% 25V X5R,0805,Samsung Electro-Mechanics,CL21A106KAYNNNE,C15850,0.0113,LCSC listed price,0.1017,1558000,https://www.lcsc.com/product-detail/C15850.html,
+3,C3,1,Capacitor (MLCC),47µF ±20% 6.3V X5R,0805,Samsung Electro-Mechanics,CL21A476MQYNNNE,C16780,0.0215,LCSC listed price,0.0215,209430,https://www.lcsc.com/product-detail/C16780.html,"Schematic value is 44µF, which is not a standard value; 47µF used. Check the 6.3V rating suits this rail."
+4,"C8,C9,C10",3,Capacitor (MLCC),22µF ±20% 25V X5R,0805,Samsung Electro-Mechanics,CL21A226MAQNNNE,C45783,0.0419,LCSC listed price,0.1257,133020,https://www.lcsc.com/product-detail/C45783.html,
+5,C11,1,Capacitor (MLCC),100µF ±20% 6.3V X5R,0805,Samsung Electro-Mechanics,CL21A107MQYNNWE,C6882730,0.4848,1+ price,0.4848,13903,https://www.lcsc.com/product-detail/C6882730.html,Rated 6.3V only; check it is on a low-voltage rail.
+6,C15,1,Capacitor (MLCC),2.2µF ±20% 6.3V X5R,0201,Samsung Electro-Mechanics,CL03A225MQ3CRNC,C77762,0.014,50+ price (MOQ 50),0.0140,578300,https://www.lcsc.com/product-detail/C77762.html,
+7,"C16,C19,C20,C21,C22,C24,C25,C26,C27,C28,C37",11,Capacitor (MLCC),100nF ±10% 16V X7R,0402,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,0.0011,LCSC listed price,0.0121,2209100,https://www.lcsc.com/product-detail/C1525.html,
+8,"C17,C18",2,Capacitor (MLCC),22µF ±20% 6.3V X5R,0402,Samsung Electro-Mechanics,CL05A226MQ5QUNC,C105226,0.0428,5+ price (MOQ 5),0.0856,477240,https://www.lcsc.com/product-detail/C105226.html,
+9,C23,1,Capacitor (MLCC),2.2µF ±20% 6.3V X5R,0402,Samsung Electro-Mechanics,CL05A225MQ5NSNC,C12530,0.0024,LCSC listed price,0.0024,1341200,https://www.lcsc.com/product-detail/C12530.html,
+10,C31,1,Capacitor (MLCC),1µF ±20% 6.3V X5R,0201,Samsung Electro-Mechanics,CL03A105MQ3CSNC,C170152,0.004,100+ price (MOQ 100),0.0040,267000,https://www.lcsc.com/product-detail/C170152.html,
+11,"C33,C34",2,Capacitor (MLCC),6.8pF 50V C0G,0402,FH,0402CG6R8C500NT,C1576,0.0023,LCSC listed price,0.0046,58800,https://www.lcsc.com/product-detail/C1576.html,"Check: 6.8pF suits a ~6-7pF load crystal, but X1 (12pF) and X2 (12.5pF) both need ~18-20pF load caps."
+12,"C35,C36",2,Capacitor (MLCC),20pF ±5% 50V C0G,0402,FH,0402CG200J500NT,C1554,0.001,LCSC listed price,0.0020,0,https://www.lcsc.com/product-detail/C1554.html,OUT OF STOCK at LCSC - swap for any in-stock 20pF 50V C0G 0402.
+13,Card1,1,Connector,"microSD (TF) card socket, push-push",SMD,Korean Hroparts Elec,TF-01A,C91145,0.1056,LCSC listed price,0.1056,130575,https://www.lcsc.com/product-detail/C91145.html,
+14,D1,1,LED,"Indicator LED, red, 625nm",0201,XINGLIGHT,XL-0201SURC,C3646923,0.0325,LCSC listed price,0.0325,58500,https://www.lcsc.com/product-detail/C3646923.html,Colour not given in schematic; red assumed.
+15,J1,1,Connector,"JST PH 2-pin, 2.0mm pitch, SMD right-angle (battery)",SMD,JST,S2B-PH-SM4-TB(LF)(SN),C295747,0.1172,LCSC listed price,0.1172,5,https://www.lcsc.com/product-detail/C295747.html,Only 5 in stock at LCSC. Schematic symbol says Screw_Terminal but the footprint is JST PH.
+16,"J2,J3",1,Connector,"Male pin header 1x40, 2.54mm (cut into two 1x3)",Through-hole,BOOMELE,2.54-1*40P,C2337,0.0883,LCSC listed price,0.0883,57890,https://www.lcsc.com/product-detail/C2337.html,One 40-pin strip per board covers J2 and J3.
+17,L1,1,Inductor,"1µH ±20%, 1.8A rated, 2.1A Isat, shielded",0603,ABRACON,AOTA-B160808S1R0MT,C25298199,0.1738,LCSC listed price,0.1738,945,https://www.lcsc.com/product-detail/C25298199.html,Check current rating against the regulator datasheet.
+18,L2,1,Inductor,1.5µH power inductor,0603,TBD,TBD,TBD,,Not yet sourced,,,https://www.lcsc.com/search?q=1.5uH%200603,Pick an in-stock 1.5µH part rated for the TPS63070/LMR51430 current.
+19,L3,1,Inductor,5.6µH power inductor,0603,TBD,TBD,TBD,,Not yet sourced,,,https://www.lcsc.com/search?q=5.6uH%200603,Pick an in-stock 5.6µH part rated for the converter current.
+20,L4,1,Ferrite bead,"600Ω @100MHz, 350mA, 500mΩ DCR",0603,TAI-TECH,FCM1608KF-601T03,C141723,0.0052,LCSC listed price,0.0052,321400,https://www.lcsc.com/product-detail/C141723.html,
+21,"R1,R2",2,Resistor,5.1kΩ ±1% 62.5mW (USB-C CC),0402,UNI-ROYAL,0402WGF5101TCE,C25905,0.0004,LCSC listed price,0.0008,6455400,https://www.lcsc.com/product-detail/C25905.html,
+22,"R3,R4,R5,R6,R8,R11,R12,R13,R16,R17,R18,R19,R20,R21,R22",15,Resistor,10kΩ ±1% 50mW,0201,UNI-ROYAL,0201WMF1002TEE,C473048,0.0005,LCSC listed price,0.0075,5468300,https://www.lcsc.com/product-detail/C473048.html,
+23,R7,1,Resistor,383Ω ±1% 50mW,0201,UNI-ROYAL,0201WMF3830TEE,C423551,0.0005,100+ price (MOQ 100),0.0005,0,https://www.lcsc.com/product-detail/C423551.html,OUT OF STOCK at LCSC - swap for any in-stock 383Ω 1% 0201.
+24,R9,1,Resistor,30.1kΩ ±1% 62.5mW,0402,UNI-ROYAL,0402WGF3012TCE,C29402,0.0006,LCSC listed price,0.0006,19900,https://www.lcsc.com/product-detail/C29402.html,
+25,R10,1,Resistor,5.23kΩ ±1% 50mW,0201,TBD,TBD,TBD,,Not yet sourced,,,https://www.lcsc.com/search?q=5.23k%200201,No in-stock 0201 part confirmed yet.
+26,R14,1,Resistor,100kΩ ±1% 62.5mW,0402,UNI-ROYAL,0402WGF1003TCE,C25741,0.0005,LCSC listed price,0.0005,5945700,https://www.lcsc.com/product-detail/C25741.html,
+27,R15,1,Resistor,13.7kΩ ±1% 50mW,0201,UNI-ROYAL,0201WMF1372TEE,C423743,0.0007,LCSC listed price,0.0007,,https://www.lcsc.com/product-detail/C423743.html,Stock unclear (LCSC listings disagree) - check before ordering.
+28,"SW1,SW2",2,Switch,"Tactile switch SPST, 3.9x3.0x2.0mm, 1.6N",SMD,XUNPU,TS-1088-AR02016,C720477,0.0278,LCSC listed price,0.0556,892440,https://www.lcsc.com/product-detail/C720477.html,
+29,U1,1,IC - battery charger,"2-cell (2S) Li-ion boost charger, 2A, USB OTG, I2C",VQFN-24 4x4,Texas Instruments,BQ25883RGER,C544362,5.6758,1+ price,5.6758,1403,https://www.lcsc.com/product-detail/C544362.html,
+30,U2,1,IC - sensor,"Barometric pressure sensor, ±0.5 hPa",LGA-10 2x2,Bosch,BMP580,C22391138,1.2144,1+ price,1.2144,7505,https://www.lcsc.com/product-detail/C22391138.html,
+31,U3,1,IC - sensor,"6-axis IMU (accel + gyro), ±32g, 8KB FIFO",LGA-14 3x2.5,TDK InvenSense,ICM-45686,C22459454,8.1769,1+ price,8.1769,4259,https://www.lcsc.com/product-detail/C22459454.html,
+32,U4,1,IC - power,"Buck converter, 4.5-36V in, 3A, 500kHz",SOT-23-6,Texas Instruments,LMR51430XDDCR,C5185863,0.4352,LCSC listed price,0.4352,11714,https://www.lcsc.com/product-detail/C5185863.html,
+33,U5,1,IC - microcontroller,"ARM Cortex-M7 MCU, 512KB flash",LQFP-64 10x10,STMicroelectronics,STM32F722RET6,C118207,11.8535,1+ price,11.8535,22,https://www.lcsc.com/product-detail/C118207.html,Only 22 in stock at LCSC.
+34,U6,1,IC - power,"Buck-boost converter, 2-16V in, 2.5-9V out, 2A",VQFN-15 2.5x3,Texas Instruments,TPS63070RNMR,C109322,0.7079,LCSC listed price,0.7079,18271,https://www.lcsc.com/product-detail/C109322.html,
+35,USB1,1,Connector,"USB Type-C receptacle, 16-pin, 5A",SMD,SHOU HAN,TYPE-C 16PIN 2MD(073),C2765186,0.04,LCSC listed price,0.0400,951760,https://www.lcsc.com/product-detail/C2765186.html,
+36,X1,1,Crystal,"25MHz, 12pF load, ±10ppm",SMD3225-4P,YXC,X322525MOB4SI,C9006,0.0464,LCSC listed price,0.0464,132945,https://www.lcsc.com/product-detail/C9006.html,
+37,X2,1,Crystal,"32.768kHz, 12.5pF load, ±20ppm",SMD3215-2P,EPSON,Q13FC13500004,C32346,0.0754,LCSC listed price,0.0754,418220,https://www.lcsc.com/product-detail/C32346.html,
+,,,,TOTAL per board (priced lines only),,,,,,,29.68,,,
