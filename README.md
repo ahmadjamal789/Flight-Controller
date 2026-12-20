@@ -1,9 +1,7 @@
 # Flight-Controller
 ``` A Rocket Filght Controller```
 
-The electronics for a small **flight controller**: the board that acts as the "brain" of a drone or similar vehicle. It reads motion and pressure sensors to work out how the vehicle is moving, runs the control software on an STM32 microcontroller, drives servos, logs data to a microSD card, and runs from a rechargeable battery that charges over USB-C.
-
-This folder contains the KiCad design. **Current status: the schematic is drafted, and PCB layout hasn't started yet.**
+A Flight controller is the board that acts as the "brain" of a drone or a rocket. It reads motion and pressure sensors to work out how the vehicle is moving, the control software runs on an STM32 microcontroller, drives servos, logs data to a microSD card, and runs from a rechargeable battery that charges over USB-C.
 
 <img width="1366" height="728" alt="Screenshot from 2026-11-05 16-14-31" src="https://github.com/user-attachments/assets/134dd9ee-3ec3-402e-9948-eef0c9b1e98f" />
 
@@ -24,9 +22,6 @@ Hardware/
     └── lcsc.3dshapes/    Generated 3D models
 ```
 
-## How to read the schematic
-
-A **schematic** is a diagram of every component and how they're electrically connected. This one is a single sheet split into labelled boxes, one per function, so each block can be read, checked and debugged on its own. Wires between blocks are mostly joined with net labels (for example `+3V3`, `VBUS`, `GND`) instead of long drawn lines.
 
 | Block | What it does |
 |---|---|
@@ -46,25 +41,25 @@ A **schematic** is a diagram of every component and how they're electrically con
 ## Block-by-block
 
 ### USB-C
-A USB-C connector brings in 5 V (`VBUS`) for charging and carries USB data to the microcontroller, so the board can be programmed and talked to from a computer.
+The USB-C connector brings in 5 V (`VBUS`) for charging and carries USB data to the microcontroller, so the board can be programmed and talked to from a computer.
 
 <img width="597" height="526" alt="Screenshot from 2026-11-08 08-54-14" src="https://github.com/user-attachments/assets/b54be109-9ae5-4d53-8dee-7b2ebc3c2a43" />
 
 
 ### Battery Charger
-A charger IC with an inductor charges the battery from `VBUS`. It has an I2C connection to the microcontroller and a thermistor input for battery temperature, so the firmware can monitor and control charging.
+I used a charger IC with an inductor charges the battery from `VBUS`. It has an I2C connection to the microcontroller and a thermistor input for battery temperature, so the firmware can monitor and control charging.
 
 <img width="481" height="454" alt="image" src="https://github.com/user-attachments/assets/e5a1bac1-9e8d-4f6f-b3de-cad3dde1ddde" />
 
 
 ### Buck-Boost Converter
-A buck-boost converter keeps its output steady whether the battery voltage is above or below the target as the battery drains. 
+The buck -boost converter keeps its output steady whether the battery voltage is above or below the target as the battery drains. 
 
 <img width="481" height="219" alt="image" src="https://github.com/user-attachments/assets/fa4ce800-b1f5-4681-80e8-8b9723bef28d" />
 
 
 ### 3.3V Boost
-A small switching regulator that provides the `+3V3` rail used by the microcontroller and the sensors. 
+small switching regulator that provides the `+3V3` rail used by the microcontroller and the sensors. 
 
 <img width="999" height="317" alt="image" src="https://github.com/user-attachments/assets/14021df6-75f6-43bf-a657-60280f63d195" />
 
@@ -83,7 +78,7 @@ The central microcontroller. Every other block connects to it:
 
 
 ### Crystal
-An external crystal gives the microcontroller a precise clock. The block holds a high-speed crystal for the main clock, plus a second, low-speed one for timekeeping. 
+The crystal ocillator gives the microcontroller a precise clock. The block holds a high-speed crystal for the main clock, plus a second, low-speed one for timekeeping. 
 
 <img width="585" height="520" alt="image" src="https://github.com/user-attachments/assets/e2a83a35-cffd-4814-9b1a-d432f71be797" />
 
@@ -120,17 +115,7 @@ A card slot for logging flight data. The data lines have pull-up resistors, whic
 
 <img width="1121" height="492" alt="image" src="https://github.com/user-attachments/assets/d877c890-98fd-43e9-8a33-5fe1672bcc45" />
 
-## Power overview
-```
-USB-C (5 V) --> Battery Charger --> Battery
-                                       |
-                                       +--> Buck-Boost Converter --> regulated rail (servos, etc.)
-                                       |
-                                       +--> 3.3V Boost --> +3V3 --> STM32, sensors, microSD
-```
-
-*(Check this against the schematic and correct the arrows if the real power path differs.)*
-
+ 
 ## Parts library
 
 Parts come from LCSC and are converted to KiCad symbols, footprints and 3D models with [easyeda2kicad](https://github.com/uPesy/easyeda2kicad.py). To add or update parts:
@@ -143,10 +128,10 @@ Parts come from LCSC and are converted to KiCad symbols, footprints and 3D model
 ## Status and next steps
 
 - [x] Schematic drafted, split into labelled blocks
-- [ ] Check every part against its datasheet (pinouts, voltages, recommended circuits)
-- [ ] Run ERC (Electrical Rules Check) and fix all errors
-- [ ] Assign footprints and verify pad sizes against the datasheets
-- [ ] PCB layout
+- [x] Check every part against its datasheet (pinouts, voltages, recommended circuits)
+- [x] Run ERC (Electrical Rules Check) and fix all errors
+- [x] Assign footprints and verify pad sizes against the datasheets
+- [x] PCB layout
 - [ ] Order and assemble the board
 
 ## Tools
